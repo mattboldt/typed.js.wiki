@@ -24,7 +24,11 @@ Here the main difference is the text input. Instead of `el.text()`, we're editin
 
 ### Fade out each typed string
 
+* Normal use：
 http://jsfiddle.net/mattboldt/68A9b/
+
+* With **`stringsElement`**：
+https://jsfiddle.net/GeorgioWan/9919vo2a/
 
 This one is quite custom, so you'll have to dig around the code a bit. Here are the main edits:
 
